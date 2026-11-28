@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-ssl_distillation_dino)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SSL_Distillation_DINO
 
 **DINO self-supervised pre-training of ResNet-18 on FashionLetters36 - PAI-SG SSL**
