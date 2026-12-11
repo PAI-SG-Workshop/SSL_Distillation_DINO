@@ -1,4 +1,4 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/logs/train_image_centernet_lab_p10_scratch_20261109_093949.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/logs/train_image_centernet_lab_p10_scratch_20261109_093949.log
 ================================================================
  IMAGE centernet_lab_p10_scratch  |  train
 ================================================================
@@ -33,7 +33,7 @@ IMAGE centernet_lab_p10_scratch | epoch 01/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 01/30 | ████████████████████████ 2050/2050 100% | loss 17.872 | 19.5 it/s | left 00:00 | total left 50:52
 Epoch 01 done  loss=17.8716  time=105.3s  conf_obj=0.0718  conf_noobj=0.0370  cls_acc=3.0788
 Elapsed 0.03 h  |  ETA for remaining 29 epoch(s): 0.85 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 02/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 3.212 | 18.7 it/s | left 01:44 | total left 52:59
 IMAGE centernet_lab_p10_scratch | epoch 02/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 3.188 | 19.0 it/s | left 01:37 | total left 51:50
@@ -58,7 +58,7 @@ IMAGE centernet_lab_p10_scratch | epoch 02/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 02/30 | ████████████████████████ 2050/2050 100% | loss 2.803 | 19.3 it/s | left 00:00 | total left 49:37
 Epoch 02 done  loss=2.8030  time=106.4s  conf_obj=0.1206  conf_noobj=0.0115  cls_acc=3.4658
 Elapsed 0.06 h  |  ETA for remaining 28 epoch(s): 0.82 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 03/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.525 | 18.6 it/s | left 01:44 | total left 51:24
 IMAGE centernet_lab_p10_scratch | epoch 03/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.557 | 19.0 it/s | left 01:37 | total left 50:15
@@ -83,7 +83,7 @@ IMAGE centernet_lab_p10_scratch | epoch 03/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 03/30 | ████████████████████████ 2050/2050 100% | loss 2.453 | 19.2 it/s | left 00:00 | total left 48:03
 Epoch 03 done  loss=2.4528  time=106.9s  conf_obj=0.1513  conf_noobj=0.0080  cls_acc=3.3078
 Elapsed 0.09 h  |  ETA for remaining 27 epoch(s): 0.80 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 04/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.307 | 18.5 it/s | left 01:45 | total left 49:42
 IMAGE centernet_lab_p10_scratch | epoch 04/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.321 | 18.9 it/s | left 01:37 | total left 48:38
@@ -108,7 +108,7 @@ IMAGE centernet_lab_p10_scratch | epoch 04/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 04/30 | ████████████████████████ 2050/2050 100% | loss 2.304 | 19.2 it/s | left 00:00 | total left 46:18
 Epoch 04 done  loss=2.3041  time=106.9s  conf_obj=0.1666  conf_noobj=0.0063  cls_acc=3.5138
 Elapsed 0.12 h  |  ETA for remaining 26 epoch(s): 0.77 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 05/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.269 | 18.7 it/s | left 01:44 | total left 47:27
 IMAGE centernet_lab_p10_scratch | epoch 05/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.270 | 19.0 it/s | left 01:37 | total left 46:39
@@ -133,7 +133,7 @@ IMAGE centernet_lab_p10_scratch | epoch 05/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 05/30 | ████████████████████████ 2050/2050 100% | loss 2.248 | 19.2 it/s | left 00:00 | total left 44:28
 Epoch 05 done  loss=2.2476  time=106.8s  conf_obj=0.1709  conf_noobj=0.0053  cls_acc=3.7036
 Elapsed 0.15 h  |  ETA for remaining 25 epoch(s): 0.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
 IMAGE centernet_lab_p10_scratch | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 61.9 it/s | left 00:06
 IMAGE centernet_lab_p10_scratch | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 65.8 it/s | left 00:04
@@ -183,7 +183,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190       3
 mean            0.0020  0.0095  0.0144  0.0344
 Inference speed incl. post-process: 136.4 img/s
 Eval curve   : epoch 5  ap50=0.0020
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_scratch | epoch 06/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 2.165 | 18.5 it/s | left 01:45 | total left 46:08
 IMAGE centernet_lab_p10_scratch | epoch 06/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 2.178 | 18.7 it/s | left 01:38 | total left 45:27
@@ -208,7 +208,7 @@ IMAGE centernet_lab_p10_scratch | epoch 06/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 06/30 | ████████████████████████ 2050/2050 100% | loss 2.068 | 19.1 it/s | left 00:00 | total left 42:50
 Epoch 06 done  loss=2.0677  time=107.1s  conf_obj=0.1820  conf_noobj=0.0050  cls_acc=5.8787
 Elapsed 0.18 h  |  ETA for remaining 24 epoch(s): 0.73 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 07/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.984 | 18.3 it/s | left 01:46 | total left 44:41
 IMAGE centernet_lab_p10_scratch | epoch 07/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.973 | 18.8 it/s | left 01:38 | total left 43:31
@@ -233,7 +233,7 @@ IMAGE centernet_lab_p10_scratch | epoch 07/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 07/30 | ████████████████████████ 2050/2050 100% | loss 1.884 | 19.1 it/s | left 00:00 | total left 41:05
 Epoch 07 done  loss=1.8843  time=107.2s  conf_obj=0.2091  conf_noobj=0.0045  cls_acc=9.5478
 Elapsed 0.21 h  |  ETA for remaining 23 epoch(s): 0.70 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 08/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.862 | 18.5 it/s | left 01:45 | total left 42:23
 IMAGE centernet_lab_p10_scratch | epoch 08/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.857 | 18.8 it/s | left 01:38 | total left 41:39
@@ -258,7 +258,7 @@ IMAGE centernet_lab_p10_scratch | epoch 08/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 08/30 | ████████████████████████ 2050/2050 100% | loss 1.807 | 19.1 it/s | left 00:00 | total left 39:15
 Epoch 08 done  loss=1.8074  time=107.1s  conf_obj=0.2243  conf_noobj=0.0040  cls_acc=11.0476
 Elapsed 0.24 h  |  ETA for remaining 22 epoch(s): 0.67 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 09/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.793 | 18.4 it/s | left 01:46 | total left 40:49
 IMAGE centernet_lab_p10_scratch | epoch 09/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.770 | 18.7 it/s | left 01:38 | total left 39:54
@@ -283,7 +283,7 @@ IMAGE centernet_lab_p10_scratch | epoch 09/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 09/30 | ████████████████████████ 2050/2050 100% | loss 1.737 | 19.1 it/s | left 00:00 | total left 37:29
 Epoch 09 done  loss=1.7370  time=107.1s  conf_obj=0.2359  conf_noobj=0.0038  cls_acc=12.4739
 Elapsed 0.27 h  |  ETA for remaining 21 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 10/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.742 | 18.3 it/s | left 01:46 | total left 39:07
 IMAGE centernet_lab_p10_scratch | epoch 10/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.722 | 18.7 it/s | left 01:38 | total left 38:08
@@ -308,7 +308,7 @@ IMAGE centernet_lab_p10_scratch | epoch 10/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 10/30 | ████████████████████████ 2050/2050 100% | loss 1.665 | 19.1 it/s | left 00:00 | total left 35:48
 Epoch 10 done  loss=1.6645  time=107.5s  conf_obj=0.2471  conf_noobj=0.0036  cls_acc=14.8834
 Elapsed 0.30 h  |  ETA for remaining 20 epoch(s): 0.61 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
 IMAGE centernet_lab_p10_scratch | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 66.1 it/s | left 00:06
 IMAGE centernet_lab_p10_scratch | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 69.0 it/s | left 00:04
@@ -358,7 +358,7 @@ Z               0.0018  0.0303  0.0833  0.0053     190      12
 mean            0.0749  0.0934  0.0757  0.1893
 Inference speed incl. post-process: 141.4 img/s
 Eval curve   : epoch 10  ap50=0.0749
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_scratch | epoch 11/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.613 | 18.3 it/s | left 01:46 | total left 37:18
 IMAGE centernet_lab_p10_scratch | epoch 11/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.640 | 18.6 it/s | left 01:39 | total left 36:31
@@ -383,7 +383,7 @@ IMAGE centernet_lab_p10_scratch | epoch 11/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 11/30 | ████████████████████████ 2050/2050 100% | loss 1.584 | 19.1 it/s | left 00:00 | total left 34:00
 Epoch 11 done  loss=1.5838  time=107.4s  conf_obj=0.2642  conf_noobj=0.0034  cls_acc=18.7171
 Elapsed 0.34 h  |  ETA for remaining 19 epoch(s): 0.59 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 12/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.532 | 18.5 it/s | left 01:45 | total left 35:05
 IMAGE centernet_lab_p10_scratch | epoch 12/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.552 | 18.8 it/s | left 01:38 | total left 34:17
@@ -408,7 +408,7 @@ IMAGE centernet_lab_p10_scratch | epoch 12/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 12/30 | ████████████████████████ 2050/2050 100% | loss 1.507 | 19.1 it/s | left 00:00 | total left 32:12
 Epoch 12 done  loss=1.5069  time=107.4s  conf_obj=0.2827  conf_noobj=0.0034  cls_acc=22.3894
 Elapsed 0.37 h  |  ETA for remaining 18 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 13/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.467 | 18.6 it/s | left 01:45 | total left 33:03
 IMAGE centernet_lab_p10_scratch | epoch 13/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.443 | 18.9 it/s | left 01:37 | total left 32:19
@@ -433,7 +433,7 @@ IMAGE centernet_lab_p10_scratch | epoch 13/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 13/30 | ████████████████████████ 2050/2050 100% | loss 1.429 | 19.1 it/s | left 00:00 | total left 30:25
 Epoch 13 done  loss=1.4290  time=107.4s  conf_obj=0.3023  conf_noobj=0.0034  cls_acc=26.6991
 Elapsed 0.40 h  |  ETA for remaining 17 epoch(s): 0.52 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 14/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.409 | 18.4 it/s | left 01:46 | total left 31:33
 IMAGE centernet_lab_p10_scratch | epoch 14/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.399 | 18.6 it/s | left 01:39 | total left 31:04
@@ -458,7 +458,7 @@ IMAGE centernet_lab_p10_scratch | epoch 14/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 14/30 | ████████████████████████ 2050/2050 100% | loss 1.376 | 19.1 it/s | left 00:00 | total left 28:40
 Epoch 14 done  loss=1.3762  time=107.6s  conf_obj=0.3171  conf_noobj=0.0033  cls_acc=30.7393
 Elapsed 0.43 h  |  ETA for remaining 16 epoch(s): 0.49 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 15/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.305 | 18.4 it/s | left 01:45 | total left 29:36
 IMAGE centernet_lab_p10_scratch | epoch 15/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.315 | 18.8 it/s | left 01:38 | total left 28:51
@@ -483,7 +483,7 @@ IMAGE centernet_lab_p10_scratch | epoch 15/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 15/30 | ████████████████████████ 2050/2050 100% | loss 1.291 | 19.1 it/s | left 00:00 | total left 26:53
 Epoch 15 done  loss=1.2913  time=107.6s  conf_obj=0.3380  conf_noobj=0.0032  cls_acc=35.5816
 Elapsed 0.46 h  |  ETA for remaining 15 epoch(s): 0.46 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (13 s)
 IMAGE centernet_lab_p10_scratch | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 66.4 it/s | left 00:06
 IMAGE centernet_lab_p10_scratch | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 67.1 it/s | left 00:04
@@ -533,7 +533,7 @@ Z               0.0374  0.1069  0.0692  0.1526     190     419
 mean            0.2078  0.2271  0.1260  0.3584
 Inference speed incl. post-process: 140.0 img/s
 Eval curve   : epoch 15  ap50=0.2078
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_scratch | epoch 16/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.251 | 18.3 it/s | left 01:46 | total left 27:54
 IMAGE centernet_lab_p10_scratch | epoch 16/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.270 | 18.7 it/s | left 01:38 | total left 27:09
@@ -558,7 +558,7 @@ IMAGE centernet_lab_p10_scratch | epoch 16/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 16/30 | ████████████████████████ 2050/2050 100% | loss 1.242 | 19.1 it/s | left 00:00 | total left 25:00
 Epoch 16 done  loss=1.2422  time=107.3s  conf_obj=0.3519  conf_noobj=0.0030  cls_acc=39.1921
 Elapsed 0.49 h  |  ETA for remaining 14 epoch(s): 0.43 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 17/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.182 | 18.4 it/s | left 01:46 | total left 25:58
 IMAGE centernet_lab_p10_scratch | epoch 17/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.202 | 18.7 it/s | left 01:38 | total left 25:20
@@ -583,7 +583,7 @@ IMAGE centernet_lab_p10_scratch | epoch 17/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 17/30 | ████████████████████████ 2050/2050 100% | loss 1.176 | 19.2 it/s | left 00:00 | total left 23:10
 Epoch 17 done  loss=1.1757  time=107.0s  conf_obj=0.3676  conf_noobj=0.0030  cls_acc=42.2483
 Elapsed 0.52 h  |  ETA for remaining 13 epoch(s): 0.40 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 18/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.135 | 18.7 it/s | left 01:44 | total left 23:40
 IMAGE centernet_lab_p10_scratch | epoch 18/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.146 | 18.9 it/s | left 01:37 | total left 23:16
@@ -608,7 +608,7 @@ IMAGE centernet_lab_p10_scratch | epoch 18/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 18/30 | ████████████████████████ 2050/2050 100% | loss 1.139 | 19.2 it/s | left 00:00 | total left 21:20
 Epoch 18 done  loss=1.1386  time=106.7s  conf_obj=0.3797  conf_noobj=0.0029  cls_acc=44.8074
 Elapsed 0.55 h  |  ETA for remaining 12 epoch(s): 0.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 19/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.152 | 18.7 it/s | left 01:44 | total left 21:47
 IMAGE centernet_lab_p10_scratch | epoch 19/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.141 | 19.0 it/s | left 01:37 | total left 21:25
@@ -633,7 +633,7 @@ IMAGE centernet_lab_p10_scratch | epoch 19/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 19/30 | ████████████████████████ 2050/2050 100% | loss 1.091 | 19.3 it/s | left 00:00 | total left 19:30
 Epoch 19 done  loss=1.0914  time=106.4s  conf_obj=0.3930  conf_noobj=0.0028  cls_acc=48.0649
 Elapsed 0.58 h  |  ETA for remaining 11 epoch(s): 0.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 20/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.019 | 18.6 it/s | left 01:44 | total left 20:07
 IMAGE centernet_lab_p10_scratch | epoch 20/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.028 | 18.9 it/s | left 01:37 | total left 19:41
@@ -658,7 +658,7 @@ IMAGE centernet_lab_p10_scratch | epoch 20/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 20/30 | ████████████████████████ 2050/2050 100% | loss 1.036 | 19.2 it/s | left 00:00 | total left 17:46
 Epoch 20 done  loss=1.0360  time=106.7s  conf_obj=0.4075  conf_noobj=0.0027  cls_acc=51.4908
 Elapsed 0.61 h  |  ETA for remaining 10 epoch(s): 0.31 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
 IMAGE centernet_lab_p10_scratch | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 67.0 it/s | left 00:06
 IMAGE centernet_lab_p10_scratch | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 69.7 it/s | left 00:04
@@ -708,7 +708,7 @@ Z               0.2727  0.2742  0.1979  0.5895     190     566
 mean            0.3646  0.3740  0.2059  0.5223
 Inference speed incl. post-process: 142.7 img/s
 Eval curve   : epoch 20  ap50=0.3646
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_scratch | epoch 21/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 1.008 | 18.5 it/s | left 01:45 | total left 18:23
 IMAGE centernet_lab_p10_scratch | epoch 21/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 1.027 | 18.9 it/s | left 01:37 | total left 17:55
@@ -733,7 +733,7 @@ IMAGE centernet_lab_p10_scratch | epoch 21/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 21/30 | ████████████████████████ 2050/2050 100% | loss 1.009 | 19.2 it/s | left 00:00 | total left 16:00
 Epoch 21 done  loss=1.0088  time=106.7s  conf_obj=0.4188  conf_noobj=0.0027  cls_acc=54.0670
 Elapsed 0.65 h  |  ETA for remaining 9 epoch(s): 0.28 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 22/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.966 | 18.4 it/s | left 01:45 | total left 16:34
 IMAGE centernet_lab_p10_scratch | epoch 22/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.971 | 18.7 it/s | left 01:38 | total left 16:13
@@ -758,7 +758,7 @@ IMAGE centernet_lab_p10_scratch | epoch 22/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 22/30 | ████████████████████████ 2050/2050 100% | loss 0.967 | 19.2 it/s | left 00:00 | total left 14:15
 Epoch 22 done  loss=0.9672  time=107.0s  conf_obj=0.4328  conf_noobj=0.0027  cls_acc=56.5155
 Elapsed 0.68 h  |  ETA for remaining 8 epoch(s): 0.25 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 23/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.955 | 18.3 it/s | left 01:46 | total left 14:48
 IMAGE centernet_lab_p10_scratch | epoch 23/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.943 | 18.8 it/s | left 01:38 | total left 14:22
@@ -783,7 +783,7 @@ IMAGE centernet_lab_p10_scratch | epoch 23/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 23/30 | ████████████████████████ 2050/2050 100% | loss 0.925 | 19.1 it/s | left 00:00 | total left 12:29
 Epoch 23 done  loss=0.9249  time=107.2s  conf_obj=0.4463  conf_noobj=0.0027  cls_acc=59.2605
 Elapsed 0.71 h  |  ETA for remaining 7 epoch(s): 0.22 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 24/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.951 | 18.4 it/s | left 01:46 | total left 12:54
 IMAGE centernet_lab_p10_scratch | epoch 24/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.931 | 18.8 it/s | left 01:38 | total left 12:32
@@ -808,7 +808,7 @@ IMAGE centernet_lab_p10_scratch | epoch 24/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 24/30 | ████████████████████████ 2050/2050 100% | loss 0.879 | 19.1 it/s | left 00:00 | total left 10:43
 Epoch 24 done  loss=0.8794  time=107.3s  conf_obj=0.4622  conf_noobj=0.0025  cls_acc=62.4500
 Elapsed 0.74 h  |  ETA for remaining 6 epoch(s): 0.18 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 25/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.846 | 18.4 it/s | left 01:46 | total left 11:03
 IMAGE centernet_lab_p10_scratch | epoch 25/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.856 | 18.8 it/s | left 01:38 | total left 10:42
@@ -833,7 +833,7 @@ IMAGE centernet_lab_p10_scratch | epoch 25/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 25/30 | ████████████████████████ 2050/2050 100% | loss 0.856 | 19.1 it/s | left 00:00 | total left 08:57
 Epoch 25 done  loss=0.8563  time=107.6s  conf_obj=0.4734  conf_noobj=0.0024  cls_acc=64.3800
 Elapsed 0.77 h  |  ETA for remaining 5 epoch(s): 0.15 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
 IMAGE centernet_lab_p10_scratch | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 65.8 it/s | left 00:06
 IMAGE centernet_lab_p10_scratch | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 69.1 it/s | left 00:04
@@ -883,7 +883,7 @@ Z               0.4651  0.4391  0.2958  0.5947     190     382
 mean            0.4152  0.4239  0.2061  0.5688
 Inference speed incl. post-process: 141.4 img/s
 Eval curve   : epoch 25  ap50=0.4152
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/eval_curve.json
 
 IMAGE centernet_lab_p10_scratch | epoch 26/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.843 | 18.5 it/s | left 01:45 | total left 09:08
 IMAGE centernet_lab_p10_scratch | epoch 26/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.819 | 18.8 it/s | left 01:38 | total left 08:54
@@ -908,7 +908,7 @@ IMAGE centernet_lab_p10_scratch | epoch 26/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 26/30 | ████████████████████████ 2050/2050 100% | loss 0.800 | 19.1 it/s | left 00:00 | total left 07:08
 Epoch 26 done  loss=0.8003  time=107.2s  conf_obj=0.4911  conf_noobj=0.0023  cls_acc=67.8170
 Elapsed 0.80 h  |  ETA for remaining 4 epoch(s): 0.12 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 27/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.789 | 18.4 it/s | left 01:46 | total left 07:20
 IMAGE centernet_lab_p10_scratch | epoch 27/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.800 | 18.8 it/s | left 01:38 | total left 07:04
@@ -933,7 +933,7 @@ IMAGE centernet_lab_p10_scratch | epoch 27/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 27/30 | ████████████████████████ 2050/2050 100% | loss 0.784 | 19.1 it/s | left 00:00 | total left 05:21
 Epoch 27 done  loss=0.7842  time=107.1s  conf_obj=0.5026  conf_noobj=0.0022  cls_acc=69.5245
 Elapsed 0.83 h  |  ETA for remaining 3 epoch(s): 0.09 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 28/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.731 | 18.3 it/s | left 01:46 | total left 05:31
 IMAGE centernet_lab_p10_scratch | epoch 28/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.721 | 18.7 it/s | left 01:39 | total left 05:18
@@ -958,7 +958,7 @@ IMAGE centernet_lab_p10_scratch | epoch 28/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 28/30 | ████████████████████████ 2050/2050 100% | loss 0.742 | 19.1 it/s | left 00:00 | total left 03:34
 Epoch 28 done  loss=0.7415  time=107.2s  conf_obj=0.5185  conf_noobj=0.0023  cls_acc=71.9573
 Elapsed 0.86 h  |  ETA for remaining 2 epoch(s): 0.06 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 29/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.715 | 18.7 it/s | left 01:44 | total left 03:33
 IMAGE centernet_lab_p10_scratch | epoch 29/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.707 | 18.9 it/s | left 01:37 | total left 03:26
@@ -983,7 +983,7 @@ IMAGE centernet_lab_p10_scratch | epoch 29/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 29/30 | ████████████████████████ 2050/2050 100% | loss 0.716 | 19.1 it/s | left 00:00 | total left 01:47
 Epoch 29 done  loss=0.7163  time=107.4s  conf_obj=0.5315  conf_noobj=0.0023  cls_acc=74.5692
 Elapsed 0.89 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 IMAGE centernet_lab_p10_scratch | epoch 30/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2050   5% | loss 0.676 | 18.5 it/s | left 01:45
 IMAGE centernet_lab_p10_scratch | epoch 30/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2050  10% | loss 0.692 | 18.8 it/s | left 01:38
@@ -1008,12 +1008,12 @@ IMAGE centernet_lab_p10_scratch | epoch 30/30 | ██████████�
 IMAGE centernet_lab_p10_scratch | epoch 30/30 | ████████████████████████ 2050/2050 100% | loss 0.681 | 19.1 it/s | left 00:00
 Epoch 30 done  loss=0.6810  time=107.4s  conf_obj=0.5451  conf_noobj=0.0022  cls_acc=76.2831
 Elapsed 0.92 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_last.pth
 
 Training time: 55.4 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (14 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_e030.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/checkpoints/image_centernet_lab_p10_scratch_fl36_e030.pth
 ================================================================
  IMAGE centernet_lab_p10_scratch  |  test evaluation after training
 ================================================================
@@ -1064,4 +1064,4 @@ Y               0.6317  0.6278  0.3051  0.7273     198     472
 Z               0.8254  0.7779  0.3684  0.8842     190     456
 mean            0.5636  0.5582  0.2638  0.6821
 Inference speed incl. post-process: 136.7 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/test_after_train_20261109_103533.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p10_scratch/eval/test_after_train_20261109_103533.json

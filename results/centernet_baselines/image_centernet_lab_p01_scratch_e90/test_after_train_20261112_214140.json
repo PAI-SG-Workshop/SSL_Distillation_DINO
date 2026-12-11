@@ -1,5 +1,5 @@
 {
-  "checkpoint": "/home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p01_scratch_e90/checkpoints/image_centernet_lab_p01_scratch_e90_fl36_e090.pth",
+  "checkpoint": "~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_lab_p01_scratch_e90/checkpoints/image_centernet_lab_p01_scratch_e90_fl36_e090.pth",
   "train_history": [
     {
       "epoch": 1,

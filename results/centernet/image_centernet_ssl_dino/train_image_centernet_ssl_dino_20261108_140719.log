@@ -1,12 +1,12 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/logs/train_image_centernet_ssl_dino_20261108_140719.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/logs/train_image_centernet_ssl_dino_20261108_140719.log
 ================================================================
  IMAGE centernet_ssl_dino  |  train
 ================================================================
 Device       : cuda
 Profile      : OD-Small v1.1  seed=777  img_size=608
 Parameters   : 14,434,489
-SSL backbone : /home/minsoogo/SSL_Wave1/runs/ssl_dino/backbone_final.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
-Pretrained   : /home/minsoogo/SSL_Wave1/runs/ssl_dino/backbone_final.pth
+SSL backbone : ~/SSL_Wave1/runs/ssl_dino/backbone_final.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
+Pretrained   : ~/SSL_Wave1/runs/ssl_dino/backbone_final.pth
 Recipe       : controlled
 Train images : 4096
 Batches/epoch: 2048  (micro batch 2 x accum 4 = effective 8)
@@ -35,7 +35,7 @@ IMAGE centernet_ssl_dino | epoch 01/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 01/30 | ████████████████████████ 2048/2048 100% | loss 17.713 | 22.3 it/s | left 00:00 | total left 44:28
 Epoch 01 done  loss=17.7128  time=92.0s  conf_obj=0.0697  conf_noobj=0.0368  cls_acc=2.8070
 Elapsed 0.03 h  |  ETA for remaining 29 epoch(s): 0.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 02/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 3.167 | 21.8 it/s | left 01:29 | total left 45:23
 IMAGE centernet_ssl_dino | epoch 02/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 3.154 | 22.1 it/s | left 01:23 | total left 44:40
@@ -60,7 +60,7 @@ IMAGE centernet_ssl_dino | epoch 02/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 02/30 | ████████████████████████ 2048/2048 100% | loss 2.787 | 22.3 it/s | left 00:00 | total left 42:48
 Epoch 02 done  loss=2.7866  time=91.8s  conf_obj=0.1149  conf_noobj=0.0094  cls_acc=2.9237
 Elapsed 0.05 h  |  ETA for remaining 28 epoch(s): 0.71 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 03/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.549 | 21.7 it/s | left 01:29 | total left 43:55
 IMAGE centernet_ssl_dino | epoch 03/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.501 | 22.0 it/s | left 01:24 | total left 43:19
@@ -85,7 +85,7 @@ IMAGE centernet_ssl_dino | epoch 03/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 03/30 | ████████████████████████ 2048/2048 100% | loss 2.447 | 22.3 it/s | left 00:00 | total left 41:20
 Epoch 03 done  loss=2.4472  time=91.9s  conf_obj=0.1459  conf_noobj=0.0049  cls_acc=3.2069
 Elapsed 0.08 h  |  ETA for remaining 27 epoch(s): 0.69 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 04/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.415 | 21.8 it/s | left 01:29 | total left 42:12
 IMAGE centernet_ssl_dino | epoch 04/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.368 | 22.1 it/s | left 01:23 | total left 41:36
@@ -110,7 +110,7 @@ IMAGE centernet_ssl_dino | epoch 04/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 04/30 | ████████████████████████ 2048/2048 100% | loss 2.327 | 22.3 it/s | left 00:00 | total left 39:47
 Epoch 04 done  loss=2.3268  time=91.9s  conf_obj=0.1593  conf_noobj=0.0040  cls_acc=3.3402
 Elapsed 0.10 h  |  ETA for remaining 26 epoch(s): 0.66 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 05/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.263 | 21.8 it/s | left 01:29 | total left 40:38
 IMAGE centernet_ssl_dino | epoch 05/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.285 | 22.0 it/s | left 01:23 | total left 40:07
@@ -135,7 +135,7 @@ IMAGE centernet_ssl_dino | epoch 05/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 05/30 | ████████████████████████ 2048/2048 100% | loss 2.283 | 22.3 it/s | left 00:00 | total left 38:19
 Epoch 05 done  loss=2.2831  time=92.0s  conf_obj=0.1632  conf_noobj=0.0038  cls_acc=3.5952
 Elapsed 0.13 h  |  ETA for remaining 25 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_dino | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.7 it/s | left 00:05
 IMAGE centernet_ssl_dino | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 76.0 it/s | left 00:04
@@ -185,7 +185,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190       3
 mean            0.0020  0.0118  0.0141  0.0335
 Inference speed incl. post-process: 161.8 img/s
 Eval curve   : epoch 5  ap50=0.0020
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
 
 IMAGE centernet_ssl_dino | epoch 06/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.219 | 21.8 it/s | left 01:29 | total left 39:08
 IMAGE centernet_ssl_dino | epoch 06/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.228 | 22.0 it/s | left 01:23 | total left 38:35
@@ -210,7 +210,7 @@ IMAGE centernet_ssl_dino | epoch 06/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 06/30 | ████████████████████████ 2048/2048 100% | loss 2.229 | 22.3 it/s | left 00:00 | total left 36:44
 Epoch 06 done  loss=2.2292  time=91.9s  conf_obj=0.1699  conf_noobj=0.0038  cls_acc=4.2768
 Elapsed 0.16 h  |  ETA for remaining 24 epoch(s): 0.63 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 07/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.127 | 21.8 it/s | left 01:29 | total left 37:31
 IMAGE centernet_ssl_dino | epoch 07/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.131 | 22.0 it/s | left 01:24 | total left 37:05
@@ -235,7 +235,7 @@ IMAGE centernet_ssl_dino | epoch 07/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 07/30 | ████████████████████████ 2048/2048 100% | loss 2.012 | 22.3 it/s | left 00:00 | total left 35:11
 Epoch 07 done  loss=2.0117  time=91.8s  conf_obj=0.1920  conf_noobj=0.0038  cls_acc=7.6439
 Elapsed 0.18 h  |  ETA for remaining 23 epoch(s): 0.60 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 08/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.928 | 21.9 it/s | left 01:29 | total left 35:50
 IMAGE centernet_ssl_dino | epoch 08/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.915 | 22.1 it/s | left 01:23 | total left 35:22
@@ -260,7 +260,7 @@ IMAGE centernet_ssl_dino | epoch 08/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 08/30 | ████████████████████████ 2048/2048 100% | loss 1.874 | 22.3 it/s | left 00:00 | total left 33:42
 Epoch 08 done  loss=1.8741  time=92.0s  conf_obj=0.2129  conf_noobj=0.0034  cls_acc=9.4836
 Elapsed 0.21 h  |  ETA for remaining 22 epoch(s): 0.58 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 09/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.847 | 21.7 it/s | left 01:29 | total left 34:29
 IMAGE centernet_ssl_dino | epoch 09/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.835 | 22.0 it/s | left 01:23 | total left 33:56
@@ -285,7 +285,7 @@ IMAGE centernet_ssl_dino | epoch 09/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 09/30 | ████████████████████████ 2048/2048 100% | loss 1.807 | 22.3 it/s | left 00:00 | total left 32:11
 Epoch 09 done  loss=1.8072  time=92.0s  conf_obj=0.2244  conf_noobj=0.0033  cls_acc=10.8682
 Elapsed 0.24 h  |  ETA for remaining 21 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 10/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.753 | 21.7 it/s | left 01:29 | total left 32:56
 IMAGE centernet_ssl_dino | epoch 10/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.765 | 22.0 it/s | left 01:24 | total left 32:28
@@ -310,7 +310,7 @@ IMAGE centernet_ssl_dino | epoch 10/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 10/30 | ████████████████████████ 2048/2048 100% | loss 1.746 | 22.2 it/s | left 00:00 | total left 30:43
 Epoch 10 done  loss=1.7457  time=92.2s  conf_obj=0.2347  conf_noobj=0.0033  cls_acc=11.8672
 Elapsed 0.26 h  |  ETA for remaining 20 epoch(s): 0.52 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_dino | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.6 it/s | left 00:05
 IMAGE centernet_ssl_dino | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -360,7 +360,7 @@ Z               0.0157  0.0233  0.0892  0.1263     190     269
 mean            0.0575  0.0721  0.0761  0.1585
 Inference speed incl. post-process: 166.9 img/s
 Eval curve   : epoch 10  ap50=0.0575
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
 
 IMAGE centernet_ssl_dino | epoch 11/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.700 | 21.7 it/s | left 01:29 | total left 31:20
 IMAGE centernet_ssl_dino | epoch 11/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.726 | 22.0 it/s | left 01:24 | total left 30:55
@@ -385,7 +385,7 @@ IMAGE centernet_ssl_dino | epoch 11/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 11/30 | ████████████████████████ 2048/2048 100% | loss 1.681 | 22.2 it/s | left 00:00 | total left 29:10
 Epoch 11 done  loss=1.6806  time=92.2s  conf_obj=0.2454  conf_noobj=0.0032  cls_acc=14.7248
 Elapsed 0.29 h  |  ETA for remaining 19 epoch(s): 0.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 12/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.699 | 21.8 it/s | left 01:29 | total left 29:40
 IMAGE centernet_ssl_dino | epoch 12/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.660 | 22.1 it/s | left 01:23 | total left 29:15
@@ -410,7 +410,7 @@ IMAGE centernet_ssl_dino | epoch 12/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 12/30 | ████████████████████████ 2048/2048 100% | loss 1.611 | 22.2 it/s | left 00:00 | total left 27:38
 Epoch 12 done  loss=1.6112  time=92.2s  conf_obj=0.2605  conf_noobj=0.0032  cls_acc=17.3006
 Elapsed 0.32 h  |  ETA for remaining 18 epoch(s): 0.48 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 13/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.565 | 21.8 it/s | left 01:29 | total left 28:08
 IMAGE centernet_ssl_dino | epoch 13/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.588 | 22.0 it/s | left 01:23 | total left 27:44
@@ -435,7 +435,7 @@ IMAGE centernet_ssl_dino | epoch 13/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 13/30 | ████████████████████████ 2048/2048 100% | loss 1.559 | 22.2 it/s | left 00:00 | total left 26:05
 Epoch 13 done  loss=1.5594  time=92.1s  conf_obj=0.2740  conf_noobj=0.0031  cls_acc=20.2426
 Elapsed 0.34 h  |  ETA for remaining 17 epoch(s): 0.45 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 14/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.549 | 21.7 it/s | left 01:29 | total left 26:41
 IMAGE centernet_ssl_dino | epoch 14/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.539 | 22.0 it/s | left 01:24 | total left 26:17
@@ -460,7 +460,7 @@ IMAGE centernet_ssl_dino | epoch 14/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 14/30 | ████████████████████████ 2048/2048 100% | loss 1.492 | 22.2 it/s | left 00:00 | total left 24:34
 Epoch 14 done  loss=1.4924  time=92.2s  conf_obj=0.2897  conf_noobj=0.0029  cls_acc=23.2248
 Elapsed 0.37 h  |  ETA for remaining 16 epoch(s): 0.42 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 15/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.421 | 21.7 it/s | left 01:29 | total left 25:03
 IMAGE centernet_ssl_dino | epoch 15/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.436 | 22.0 it/s | left 01:23 | total left 24:39
@@ -485,7 +485,7 @@ IMAGE centernet_ssl_dino | epoch 15/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 15/30 | ████████████████████████ 2048/2048 100% | loss 1.423 | 22.2 it/s | left 00:00 | total left 23:04
 Epoch 15 done  loss=1.4228  time=92.3s  conf_obj=0.3071  conf_noobj=0.0030  cls_acc=27.4473
 Elapsed 0.39 h  |  ETA for remaining 15 epoch(s): 0.39 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_dino | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 65.6 it/s | left 00:06
 IMAGE centernet_ssl_dino | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 74.9 it/s | left 00:04
@@ -535,7 +535,7 @@ Z               0.1870  0.2275  0.1772  0.6947     190     745
 mean            0.1930  0.2064  0.1536  0.3592
 Inference speed incl. post-process: 162.7 img/s
 Eval curve   : epoch 15  ap50=0.1930
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
 
 IMAGE centernet_ssl_dino | epoch 16/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.396 | 21.7 it/s | left 01:29 | total left 23:31
 IMAGE centernet_ssl_dino | epoch 16/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.377 | 22.0 it/s | left 01:24 | total left 23:09
@@ -560,7 +560,7 @@ IMAGE centernet_ssl_dino | epoch 16/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 16/30 | ████████████████████████ 2048/2048 100% | loss 1.356 | 22.3 it/s | left 00:00 | total left 21:26
 Epoch 16 done  loss=1.3560  time=91.9s  conf_obj=0.3235  conf_noobj=0.0028  cls_acc=31.8213
 Elapsed 0.42 h  |  ETA for remaining 14 epoch(s): 0.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 17/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.324 | 21.8 it/s | left 01:29 | total left 21:48
 IMAGE centernet_ssl_dino | epoch 17/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.290 | 22.1 it/s | left 01:23 | total left 21:26
@@ -585,7 +585,7 @@ IMAGE centernet_ssl_dino | epoch 17/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 17/30 | ████████████████████████ 2048/2048 100% | loss 1.289 | 22.3 it/s | left 00:00 | total left 19:53
 Epoch 17 done  loss=1.2889  time=91.8s  conf_obj=0.3395  conf_noobj=0.0028  cls_acc=35.2891
 Elapsed 0.45 h  |  ETA for remaining 13 epoch(s): 0.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 18/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.262 | 21.8 it/s | left 01:29 | total left 20:16
 IMAGE centernet_ssl_dino | epoch 18/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.267 | 22.0 it/s | left 01:23 | total left 20:00
@@ -610,7 +610,7 @@ IMAGE centernet_ssl_dino | epoch 18/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 18/30 | ████████████████████████ 2048/2048 100% | loss 1.243 | 22.3 it/s | left 00:00 | total left 18:22
 Epoch 18 done  loss=1.2434  time=91.9s  conf_obj=0.3530  conf_noobj=0.0026  cls_acc=38.7632
 Elapsed 0.48 h  |  ETA for remaining 12 epoch(s): 0.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 19/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.203 | 21.7 it/s | left 01:29 | total left 18:47
 IMAGE centernet_ssl_dino | epoch 19/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.210 | 22.0 it/s | left 01:23 | total left 18:26
@@ -635,7 +635,7 @@ IMAGE centernet_ssl_dino | epoch 19/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 19/30 | ████████████████████████ 2048/2048 100% | loss 1.198 | 22.3 it/s | left 00:00 | total left 16:49
 Epoch 19 done  loss=1.1984  time=91.8s  conf_obj=0.3672  conf_noobj=0.0024  cls_acc=41.1331
 Elapsed 0.50 h  |  ETA for remaining 11 epoch(s): 0.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 20/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.180 | 21.8 it/s | left 01:29 | total left 17:10
 IMAGE centernet_ssl_dino | epoch 20/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.173 | 22.0 it/s | left 01:23 | total left 16:54
@@ -660,7 +660,7 @@ IMAGE centernet_ssl_dino | epoch 20/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 20/30 | ████████████████████████ 2048/2048 100% | loss 1.157 | 22.3 it/s | left 00:00 | total left 15:16
 Epoch 20 done  loss=1.1574  time=91.7s  conf_obj=0.3801  conf_noobj=0.0023  cls_acc=43.9698
 Elapsed 0.53 h  |  ETA for remaining 10 epoch(s): 0.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_dino | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.2 it/s | left 00:05
 IMAGE centernet_ssl_dino | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.8 it/s | left 00:03
@@ -710,7 +710,7 @@ Z               0.3280  0.3602  0.2954  0.5053     190     325
 mean            0.3521  0.3613  0.2315  0.5059
 Inference speed incl. post-process: 166.7 img/s
 Eval curve   : epoch 20  ap50=0.3521
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
 
 IMAGE centernet_ssl_dino | epoch 21/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.106 | 21.6 it/s | left 01:30 | total left 15:43
 IMAGE centernet_ssl_dino | epoch 21/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.135 | 21.9 it/s | left 01:24 | total left 15:25
@@ -735,7 +735,7 @@ IMAGE centernet_ssl_dino | epoch 21/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 21/30 | ████████████████████████ 2048/2048 100% | loss 1.119 | 22.3 it/s | left 00:00 | total left 13:46
 Epoch 21 done  loss=1.1188  time=91.8s  conf_obj=0.3904  conf_noobj=0.0023  cls_acc=46.1868
 Elapsed 0.56 h  |  ETA for remaining 9 epoch(s): 0.24 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 22/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.101 | 21.8 it/s | left 01:29 | total left 14:01
 IMAGE centernet_ssl_dino | epoch 22/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.103 | 22.0 it/s | left 01:23 | total left 13:47
@@ -760,7 +760,7 @@ IMAGE centernet_ssl_dino | epoch 22/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 22/30 | ████████████████████████ 2048/2048 100% | loss 1.082 | 22.3 it/s | left 00:00 | total left 12:15
 Epoch 22 done  loss=1.0822  time=91.9s  conf_obj=0.4010  conf_noobj=0.0023  cls_acc=48.3013
 Elapsed 0.58 h  |  ETA for remaining 8 epoch(s): 0.21 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 23/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.063 | 21.7 it/s | left 01:29 | total left 12:29
 IMAGE centernet_ssl_dino | epoch 23/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.061 | 22.0 it/s | left 01:24 | total left 12:16
@@ -785,7 +785,7 @@ IMAGE centernet_ssl_dino | epoch 23/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 23/30 | ████████████████████████ 2048/2048 100% | loss 1.074 | 22.3 it/s | left 00:00 | total left 10:43
 Epoch 23 done  loss=1.0740  time=91.9s  conf_obj=0.4068  conf_noobj=0.0023  cls_acc=49.7043
 Elapsed 0.61 h  |  ETA for remaining 7 epoch(s): 0.19 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 24/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.022 | 21.7 it/s | left 01:29 | total left 10:55
 IMAGE centernet_ssl_dino | epoch 24/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.023 | 22.0 it/s | left 01:23 | total left 10:42
@@ -810,7 +810,7 @@ IMAGE centernet_ssl_dino | epoch 24/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 24/30 | ████████████████████████ 2048/2048 100% | loss 1.036 | 22.3 it/s | left 00:00 | total left 09:10
 Epoch 24 done  loss=1.0361  time=91.8s  conf_obj=0.4160  conf_noobj=0.0022  cls_acc=51.8601
 Elapsed 0.63 h  |  ETA for remaining 6 epoch(s): 0.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 25/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.009 | 21.8 it/s | left 01:29 | total left 09:19
 IMAGE centernet_ssl_dino | epoch 25/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.012 | 22.0 it/s | left 01:23 | total left 09:09
@@ -835,7 +835,7 @@ IMAGE centernet_ssl_dino | epoch 25/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 25/30 | ████████████████████████ 2048/2048 100% | loss 1.015 | 22.3 it/s | left 00:00 | total left 07:39
 Epoch 25 done  loss=1.0145  time=91.9s  conf_obj=0.4238  conf_noobj=0.0021  cls_acc=53.0347
 Elapsed 0.66 h  |  ETA for remaining 5 epoch(s): 0.13 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_dino | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.9 it/s | left 00:05
 IMAGE centernet_ssl_dino | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -885,7 +885,7 @@ Z               0.5653  0.5518  0.3043  0.7737     190     483
 mean            0.4611  0.4705  0.2292  0.5967
 Inference speed incl. post-process: 167.3 img/s
 Eval curve   : epoch 25  ap50=0.4611
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/eval_curve.json
 
 IMAGE centernet_ssl_dino | epoch 26/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.025 | 21.7 it/s | left 01:29 | total left 07:46
 IMAGE centernet_ssl_dino | epoch 26/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.013 | 22.0 it/s | left 01:23 | total left 07:35
@@ -910,7 +910,7 @@ IMAGE centernet_ssl_dino | epoch 26/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 26/30 | ████████████████████████ 2048/2048 100% | loss 0.994 | 22.3 it/s | left 00:00 | total left 06:07
 Epoch 26 done  loss=0.9941  time=91.8s  conf_obj=0.4313  conf_noobj=0.0021  cls_acc=55.0123
 Elapsed 0.69 h  |  ETA for remaining 4 epoch(s): 0.11 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 27/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.957 | 21.8 it/s | left 01:29 | total left 06:11
 IMAGE centernet_ssl_dino | epoch 27/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.976 | 22.0 it/s | left 01:23 | total left 06:03
@@ -935,7 +935,7 @@ IMAGE centernet_ssl_dino | epoch 27/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 27/30 | ████████████████████████ 2048/2048 100% | loss 0.970 | 22.3 it/s | left 00:00 | total left 04:35
 Epoch 27 done  loss=0.9697  time=92.0s  conf_obj=0.4402  conf_noobj=0.0021  cls_acc=56.5833
 Elapsed 0.72 h  |  ETA for remaining 3 epoch(s): 0.08 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 28/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.964 | 21.7 it/s | left 01:29 | total left 04:38
 IMAGE centernet_ssl_dino | epoch 28/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.956 | 22.0 it/s | left 01:23 | total left 04:29
@@ -960,7 +960,7 @@ IMAGE centernet_ssl_dino | epoch 28/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 28/30 | ████████████████████████ 2048/2048 100% | loss 0.956 | 22.3 it/s | left 00:00 | total left 03:03
 Epoch 28 done  loss=0.9560  time=91.9s  conf_obj=0.4461  conf_noobj=0.0021  cls_acc=58.2786
 Elapsed 0.74 h  |  ETA for remaining 2 epoch(s): 0.05 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 29/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.914 | 21.8 it/s | left 01:29 | total left 03:02
 IMAGE centernet_ssl_dino | epoch 29/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.911 | 22.1 it/s | left 01:23 | total left 02:56
@@ -985,7 +985,7 @@ IMAGE centernet_ssl_dino | epoch 29/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 29/30 | ████████████████████████ 2048/2048 100% | loss 0.925 | 22.3 it/s | left 00:00 | total left 01:31
 Epoch 29 done  loss=0.9247  time=91.8s  conf_obj=0.4561  conf_noobj=0.0021  cls_acc=59.8907
 Elapsed 0.77 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 IMAGE centernet_ssl_dino | epoch 30/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.890 | 21.8 it/s | left 01:29
 IMAGE centernet_ssl_dino | epoch 30/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.889 | 22.1 it/s | left 01:23
@@ -1010,12 +1010,12 @@ IMAGE centernet_ssl_dino | epoch 30/30 | █████████████
 IMAGE centernet_ssl_dino | epoch 30/30 | ████████████████████████ 2048/2048 100% | loss 0.892 | 22.3 it/s | left 00:00
 Epoch 30 done  loss=0.8924  time=92.0s  conf_obj=0.4670  conf_noobj=0.0021  cls_acc=61.8993
 Elapsed 0.79 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_last.pth
 
 Training time: 47.5 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_e030.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/checkpoints/image_centernet_ssl_dino_fl36_e030.pth
 ================================================================
  IMAGE centernet_ssl_dino  |  test evaluation after training
 ================================================================
@@ -1066,4 +1066,4 @@ Y               0.7432  0.7392  0.1223  0.8232     198    1333
 Z               0.8464  0.8180  0.3714  0.9421     190     482
 mean            0.5902  0.5833  0.3066  0.6952
 Inference speed incl. post-process: 164.2 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/test_after_train_20261108_145509.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_dino/eval/test_after_train_20261108_145509.json

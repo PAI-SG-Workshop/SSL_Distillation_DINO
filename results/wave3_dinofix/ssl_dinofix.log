@@ -1,0 +1,104 @@
+2026-12-11 18:24:51  start dinofix: epochs 50, steps/epoch 128, batch 256, recipe {'lr': 0.3, 'wd': 1e-06, 'aug': 'asymmetric', 'tau': 0.9995}, aug [(0.08, 0.4, 0.4, 0.8, 0.0, 0.0), (0.08, 0.4, 0.4, 0.8, 0.0, 0.2)], workers 8
+2026-12-11 18:25:16  diag epoch 1: dinofix teacher t 0.0420 teacher entropy 5.285 (ln K 5.545), prototypes used in batch 127
+2026-12-11 18:25:16  epoch 1/50 loss 5.4956 lr 0.0298 collapse 0.46 tau 0.99950 time 0.4 min (1282 samples/s) gpu[T,MHz,W,MiB] 70, 2325, 93.33, 2963
+2026-12-11 18:25:41  diag epoch 2: dinofix teacher t 0.0440 teacher entropy 5.312 (ln K 5.545), prototypes used in batch 111
+2026-12-11 18:25:41  epoch 2/50 loss 5.4967 lr 0.0598 collapse 0.46 tau 0.99950 time 0.4 min (1341 samples/s) gpu[T,MHz,W,MiB] 73, 2415, 111.67, 2963
+2026-12-11 18:26:06  diag epoch 3: dinofix teacher t 0.0460 teacher entropy 5.335 (ln K 5.545), prototypes used in batch 109
+2026-12-11 18:26:06  epoch 3/50 loss 5.4965 lr 0.0898 collapse 0.46 tau 0.99950 time 0.4 min (1336 samples/s) gpu[T,MHz,W,MiB] 70, 2340, 94.33, 2963
+2026-12-11 18:26:31  diag epoch 4: dinofix teacher t 0.0480 teacher entropy 5.362 (ln K 5.545), prototypes used in batch 100
+2026-12-11 18:26:31  epoch 4/50 loss 5.5001 lr 0.1198 collapse 0.46 tau 0.99951 time 0.4 min (1334 samples/s) gpu[T,MHz,W,MiB] 77, 2205, 93.27, 2963
+2026-12-11 18:26:56  diag epoch 5: dinofix teacher t 0.0500 teacher entropy 5.387 (ln K 5.545), prototypes used in batch 93
+2026-12-11 18:26:56  epoch 5/50 loss 5.5023 lr 0.1498 collapse 0.46 tau 0.99951 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 78, 2385, 97.42, 2963
+2026-12-11 18:27:00  gate kNN top1 0.7529  (random init None)
+2026-12-11 18:27:24  diag epoch 6: dinofix teacher t 0.0520 teacher entropy 5.407 (ln K 5.545), prototypes used in batch 93
+2026-12-11 18:27:24  epoch 6/50 loss 5.5048 lr 0.1798 collapse 0.46 tau 0.99952 time 0.4 min (1332 samples/s) gpu[T,MHz,W,MiB] 80, 2400, 95.02, 2973
+2026-12-11 18:27:49  diag epoch 7: dinofix teacher t 0.0540 teacher entropy 5.425 (ln K 5.545), prototypes used in batch 86
+2026-12-11 18:27:49  epoch 7/50 loss 5.5075 lr 0.2098 collapse 0.46 tau 0.99952 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 78, 2325, 93.10, 2973
+2026-12-11 18:28:14  diag epoch 8: dinofix teacher t 0.0560 teacher entropy 5.437 (ln K 5.545), prototypes used in batch 80
+2026-12-11 18:28:14  epoch 8/50 loss 5.5093 lr 0.2398 collapse 0.46 tau 0.99953 time 0.4 min (1327 samples/s) gpu[T,MHz,W,MiB] 79, 2295, 92.65, 2973
+2026-12-11 18:28:39  diag epoch 9: dinofix teacher t 0.0580 teacher entropy 5.442 (ln K 5.545), prototypes used in batch 71
+2026-12-11 18:28:39  epoch 9/50 loss 5.5110 lr 0.2698 collapse 0.46 tau 0.99954 time 0.4 min (1328 samples/s) gpu[T,MHz,W,MiB] 79, 2205, 93.05, 2973
+2026-12-11 18:29:04  diag epoch 10: dinofix teacher t 0.0600 teacher entropy 5.453 (ln K 5.545), prototypes used in batch 72
+2026-12-11 18:29:04  epoch 10/50 loss 5.5129 lr 0.2998 collapse 0.47 tau 0.99955 time 0.4 min (1328 samples/s) gpu[T,MHz,W,MiB] 79, 2415, 95.37, 2973
+2026-12-11 18:29:29  diag epoch 11: dinofix teacher t 0.0620 teacher entropy 5.462 (ln K 5.545), prototypes used in batch 71
+2026-12-11 18:29:29  epoch 11/50 loss 5.5139 lr 0.2995 collapse 0.47 tau 0.99956 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 77, 2250, 96.45, 2973
+2026-12-11 18:29:54  diag epoch 12: dinofix teacher t 0.0640 teacher entropy 5.468 (ln K 5.545), prototypes used in batch 73
+2026-12-11 18:29:54  epoch 12/50 loss 5.5154 lr 0.2982 collapse 0.47 tau 0.99957 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 73, 2205, 94.40, 2973
+2026-12-11 18:30:19  diag epoch 13: dinofix teacher t 0.0660 teacher entropy 5.474 (ln K 5.545), prototypes used in batch 64
+2026-12-11 18:30:19  epoch 13/50 loss 5.5169 lr 0.2959 collapse 0.47 tau 0.99958 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 79, 2220, 112.92, 2973
+2026-12-11 18:30:44  diag epoch 14: dinofix teacher t 0.0680 teacher entropy 5.478 (ln K 5.545), prototypes used in batch 62
+2026-12-11 18:30:44  epoch 14/50 loss 5.5189 lr 0.2927 collapse 0.47 tau 0.99959 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 78, 2415, 95.00, 2973
+2026-12-11 18:31:09  diag epoch 15: dinofix teacher t 0.0700 teacher entropy 5.480 (ln K 5.545), prototypes used in batch 59
+2026-12-11 18:31:09  epoch 15/50 loss 5.5198 lr 0.2886 collapse 0.47 tau 0.99960 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 79, 2325, 93.49, 2973
+2026-12-11 18:31:34  diag epoch 16: dinofix teacher t 0.0700 teacher entropy 5.481 (ln K 5.545), prototypes used in batch 53
+2026-12-11 18:31:34  epoch 16/50 loss 5.5209 lr 0.2837 collapse 0.47 tau 0.99962 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 81, 2385, 92.92, 2973
+2026-12-11 18:31:59  diag epoch 17: dinofix teacher t 0.0700 teacher entropy 5.484 (ln K 5.545), prototypes used in batch 53
+2026-12-11 18:31:59  epoch 17/50 loss 5.5208 lr 0.2779 collapse 0.47 tau 0.99963 time 0.4 min (1327 samples/s) gpu[T,MHz,W,MiB] 81, 2325, 92.35, 2973
+2026-12-11 18:32:24  diag epoch 18: dinofix teacher t 0.0700 teacher entropy 5.484 (ln K 5.545), prototypes used in batch 51
+2026-12-11 18:32:24  epoch 18/50 loss 5.5207 lr 0.2714 collapse 0.47 tau 0.99964 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 80, 2400, 94.48, 2973
+2026-12-11 18:32:49  diag epoch 19: dinofix teacher t 0.0700 teacher entropy 5.486 (ln K 5.545), prototypes used in batch 53
+2026-12-11 18:32:49  epoch 19/50 loss 5.5201 lr 0.2641 collapse 0.47 tau 0.99966 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 81, 2445, 95.25, 2973
+2026-12-11 18:33:14  diag epoch 20: dinofix teacher t 0.0700 teacher entropy 5.485 (ln K 5.545), prototypes used in batch 42
+2026-12-11 18:33:14  epoch 20/50 loss 5.5202 lr 0.2561 collapse 0.47 tau 0.99967 time 0.4 min (1328 samples/s) gpu[T,MHz,W,MiB] 80, 2340, 96.19, 2973
+2026-12-11 18:33:39  diag epoch 21: dinofix teacher t 0.0700 teacher entropy 5.487 (ln K 5.545), prototypes used in batch 49
+2026-12-11 18:33:39  epoch 21/50 loss 5.5206 lr 0.2475 collapse 0.48 tau 0.99969 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 78, 2295, 94.16, 2973
+2026-12-11 18:34:03  diag epoch 22: dinofix teacher t 0.0700 teacher entropy 5.488 (ln K 5.545), prototypes used in batch 49
+2026-12-11 18:34:04  epoch 22/50 loss 5.5204 lr 0.2382 collapse 0.48 tau 0.99970 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 75, 2385, 97.71, 2973
+2026-12-11 18:34:28  diag epoch 23: dinofix teacher t 0.0700 teacher entropy 5.486 (ln K 5.545), prototypes used in batch 49
+2026-12-11 18:34:29  epoch 23/50 loss 5.5201 lr 0.2285 collapse 0.47 tau 0.99972 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 80, 2355, 95.57, 2973
+2026-12-11 18:34:53  diag epoch 24: dinofix teacher t 0.0700 teacher entropy 5.489 (ln K 5.545), prototypes used in batch 52
+2026-12-11 18:34:53  epoch 24/50 loss 5.5205 lr 0.2182 collapse 0.47 tau 0.99973 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 78, 2295, 94.59, 2973
+2026-12-11 18:35:18  diag epoch 25: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 46
+2026-12-11 18:35:18  epoch 25/50 loss 5.5207 lr 0.2075 collapse 0.48 tau 0.99975 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 74, 2205, 93.67, 2973
+2026-12-11 18:35:43  diag epoch 26: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 46
+2026-12-11 18:35:43  epoch 26/50 loss 5.5208 lr 0.1964 collapse 0.48 tau 0.99977 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 81, 2370, 92.23, 2973
+2026-12-11 18:36:08  diag epoch 27: dinofix teacher t 0.0700 teacher entropy 5.489 (ln K 5.545), prototypes used in batch 41
+2026-12-11 18:36:08  epoch 27/50 loss 5.5206 lr 0.1851 collapse 0.47 tau 0.99978 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 81, 2295, 92.98, 2973
+2026-12-11 18:36:33  diag epoch 28: dinofix teacher t 0.0700 teacher entropy 5.488 (ln K 5.545), prototypes used in batch 40
+2026-12-11 18:36:33  epoch 28/50 loss 5.5204 lr 0.1736 collapse 0.48 tau 0.99980 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 79, 2235, 99.55, 2973
+2026-12-11 18:36:58  diag epoch 29: dinofix teacher t 0.0700 teacher entropy 5.489 (ln K 5.545), prototypes used in batch 46
+2026-12-11 18:36:58  epoch 29/50 loss 5.5206 lr 0.1619 collapse 0.47 tau 0.99981 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 81, 2355, 96.57, 2973
+2026-12-11 18:37:23  diag epoch 30: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 46
+2026-12-11 18:37:23  epoch 30/50 loss 5.5207 lr 0.1501 collapse 0.48 tau 0.99983 time 0.4 min (1331 samples/s) gpu[T,MHz,W,MiB] 73, 2460, 26.56, 2973
+2026-12-11 18:37:48  diag epoch 31: dinofix teacher t 0.0700 teacher entropy 5.493 (ln K 5.545), prototypes used in batch 43
+2026-12-11 18:37:48  epoch 31/50 loss 5.5205 lr 0.1383 collapse 0.47 tau 0.99984 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 79, 2355, 96.20, 2973
+2026-12-11 18:38:13  diag epoch 32: dinofix teacher t 0.0700 teacher entropy 5.488 (ln K 5.545), prototypes used in batch 47
+2026-12-11 18:38:13  epoch 32/50 loss 5.5209 lr 0.1266 collapse 0.47 tau 0.99986 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 74, 2280, 91.65, 2973
+2026-12-11 18:38:38  diag epoch 33: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 50
+2026-12-11 18:38:38  epoch 33/50 loss 5.5204 lr 0.1151 collapse 0.48 tau 0.99987 time 0.4 min (1327 samples/s) gpu[T,MHz,W,MiB] 81, 2385, 93.32, 2973
+2026-12-11 18:39:03  diag epoch 34: dinofix teacher t 0.0700 teacher entropy 5.491 (ln K 5.545), prototypes used in batch 43
+2026-12-11 18:39:03  epoch 34/50 loss 5.5207 lr 0.1037 collapse 0.47 tau 0.99988 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 75, 2235, 93.39, 2973
+2026-12-11 18:39:28  diag epoch 35: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 47
+2026-12-11 18:39:28  epoch 35/50 loss 5.5208 lr 0.0927 collapse 0.47 tau 0.99990 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 80, 2460, 96.33, 2973
+2026-12-11 18:39:53  diag epoch 36: dinofix teacher t 0.0700 teacher entropy 5.493 (ln K 5.545), prototypes used in batch 51
+2026-12-11 18:39:53  epoch 36/50 loss 5.5204 lr 0.0820 collapse 0.47 tau 0.99991 time 0.4 min (1330 samples/s) gpu[T,MHz,W,MiB] 76, 2355, 93.12, 2973
+2026-12-11 18:40:18  diag epoch 37: dinofix teacher t 0.0700 teacher entropy 5.491 (ln K 5.545), prototypes used in batch 44
+2026-12-11 18:40:18  epoch 37/50 loss 5.5209 lr 0.0717 collapse 0.47 tau 0.99992 time 0.4 min (1328 samples/s) gpu[T,MHz,W,MiB] 80, 2220, 97.87, 2973
+2026-12-11 18:40:43  diag epoch 38: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 51
+2026-12-11 18:40:43  epoch 38/50 loss 5.5206 lr 0.0619 collapse 0.47 tau 0.99993 time 0.4 min (1327 samples/s) gpu[T,MHz,W,MiB] 80, 2370, 93.89, 2973
+2026-12-11 18:41:08  diag epoch 39: dinofix teacher t 0.0700 teacher entropy 5.490 (ln K 5.545), prototypes used in batch 39
+2026-12-11 18:41:08  epoch 39/50 loss 5.5207 lr 0.0527 collapse 0.47 tau 0.99994 time 0.4 min (1326 samples/s) gpu[T,MHz,W,MiB] 81, 2220, 96.00, 2973
+2026-12-11 18:41:33  diag epoch 40: dinofix teacher t 0.0700 teacher entropy 5.493 (ln K 5.545), prototypes used in batch 44
+2026-12-11 18:41:33  epoch 40/50 loss 5.5209 lr 0.0440 collapse 0.47 tau 0.99995 time 0.4 min (1327 samples/s) gpu[T,MHz,W,MiB] 81, 2295, 94.69, 2973
+2026-12-11 18:41:58  diag epoch 41: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 53
+2026-12-11 18:41:58  epoch 41/50 loss 5.5206 lr 0.0360 collapse 0.47 tau 0.99996 time 0.4 min (1326 samples/s) gpu[T,MHz,W,MiB] 80, 2415, 97.21, 2973
+2026-12-11 18:42:23  diag epoch 42: dinofix teacher t 0.0700 teacher entropy 5.491 (ln K 5.545), prototypes used in batch 43
+2026-12-11 18:42:23  epoch 42/50 loss 5.5208 lr 0.0287 collapse 0.47 tau 0.99997 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 75, 2325, 94.07, 2973
+2026-12-11 18:42:48  diag epoch 43: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 42
+2026-12-11 18:42:48  epoch 43/50 loss 5.5209 lr 0.0222 collapse 0.47 tau 0.99998 time 0.4 min (1326 samples/s) gpu[T,MHz,W,MiB] 77, 2415, 96.15, 2973
+2026-12-11 18:43:13  diag epoch 44: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 45
+2026-12-11 18:43:13  epoch 44/50 loss 5.5204 lr 0.0164 collapse 0.47 tau 0.99998 time 0.4 min (1326 samples/s) gpu[T,MHz,W,MiB] 78, 2325, 94.86, 2973
+2026-12-11 18:43:37  diag epoch 45: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 47
+2026-12-11 18:43:38  epoch 45/50 loss 5.5203 lr 0.0115 collapse 0.47 tau 0.99999 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 81, 2220, 93.30, 2973
+2026-12-11 18:44:03  diag epoch 46: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 45
+2026-12-11 18:44:03  epoch 46/50 loss 5.5205 lr 0.0074 collapse 0.47 tau 0.99999 time 0.4 min (1328 samples/s) gpu[T,MHz,W,MiB] 79, 2265, 94.85, 2973
+2026-12-11 18:44:27  diag epoch 47: dinofix teacher t 0.0700 teacher entropy 5.492 (ln K 5.545), prototypes used in batch 47
+2026-12-11 18:44:28  epoch 47/50 loss 5.5208 lr 0.0042 collapse 0.47 tau 1.00000 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 74, 2415, 93.77, 2973
+2026-12-11 18:44:52  diag epoch 48: dinofix teacher t 0.0700 teacher entropy 5.493 (ln K 5.545), prototypes used in batch 44
+2026-12-11 18:44:53  epoch 48/50 loss 5.5202 lr 0.0019 collapse 0.47 tau 1.00000 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 80, 2430, 93.53, 2973
+2026-12-11 18:45:17  diag epoch 49: dinofix teacher t 0.0700 teacher entropy 5.489 (ln K 5.545), prototypes used in batch 43
+2026-12-11 18:45:18  epoch 49/50 loss 5.5204 lr 0.0005 collapse 0.47 tau 1.00000 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 81, 2385, 97.75, 2973
+2026-12-11 18:45:42  diag epoch 50: dinofix teacher t 0.0700 teacher entropy 5.491 (ln K 5.545), prototypes used in batch 48
+2026-12-11 18:45:42  epoch 50/50 loss 5.5203 lr 0.0000 collapse 0.47 tau 1.00000 time 0.4 min (1329 samples/s) gpu[T,MHz,W,MiB] 81, 2280, 93.61, 2973
+2026-12-11 18:45:47  final kNN 0.7464 probe top1 0.7991 macro F1 0.7971
+2026-12-11 18:45:47  DONE dinofix
